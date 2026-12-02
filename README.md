@@ -4,11 +4,11 @@ Jogo educativo de navegador sobre **Meteorologia** para estudantes do Ensino Fun
 
 ## Como jogar
 
-Baixe o arquivo `reino-dos-climas.html` e abra no navegador. Não precisa instalar nada.
+Baixe o arquivo `index.html` e abra no navegador. Não precisa instalar nada.
 
 ## Arquivos
 
-- `reino-dos-climas.html` — o jogo completo, em um único arquivo.
+- `index.html` — o jogo completo, em um único arquivo.
 - `prompt-reino-dos-climas.md` — o prompt completo usado para gerar o jogo (versão Markdown).
 - `prompt-reino-dos-climas.txt` — o mesmo prompt em texto puro.
 
